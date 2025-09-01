@@ -1,0 +1,228 @@
+/* ****************************************nav***************************************************** */
+/* small */
+@media screen and (max-width: 767px) {
+  .nav-content {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .nav-content .list-links {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    display: none;
+    background-color: white;
+    padding-bottom: 10px;
+  }
+
+  .nav-content .list-links li {
+    padding: 10px 0;
+  }
+
+  .menu-icon {
+    display: block;
+    padding: 10px;
+  }
+
+  .mood {
+    order: 1;
+    padding: 10px;
+  }
+}
+
+/* *************************************************header********************************************************* */
+
+/* Medium */
+@media screen and (max-width: 991px) {
+  .header-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .dish-img {
+    width: 70%;
+  }
+
+  .header .header-content .header-titel h2 {
+    font-size: 40px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+
+  .watch span {
+    font-size: 14px;
+  }
+}
+
+/* Very small */
+@media screen and (max-width: 576px) {
+  .dish-img {
+    width: 90%;
+  }
+
+  .con {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn, .watch span {
+    width: 100%;
+  }
+}
+
+/* *************************************************************chefes********************************************************** */
+/* Medium */
+@media screen and (max-width: 992px) {
+  .chef-img .item {
+    width: 48%;
+  }
+}
+
+/* Small */
+@media screen and (max-width: 768px) {
+  .chef-img {
+    justify-content: center;
+  }
+
+  .chef-img .item {
+    width: 100%;
+  }
+}
+
+/* ****************************************************** gallary***************************************************************** */
+
+/* Medium  */
+@media screen and (max-width: 992px) {
+  .pic-col {
+    flex: 1 1 45%; 
+  }
+}
+
+/* Small  */
+@media screen and (max-width: 768px) {
+  .gallery-flex {
+    flex-direction: column;
+  }
+
+  .pic-col {
+    width: 100%;
+  }
+}
+
+/* ********************************************contact************************************************* */
+/*  Medium  */
+@media screen and (max-width: 992px) {
+  .con-item {
+    width: 100%;
+  }
+
+  .contact .titel-con h2,
+  #con-col {
+    font-size: 40px;
+  }
+}
+
+/* Small */
+@media screen and (max-width: 768px) {
+  .contact-form .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-form .form-row input {
+    min-width: 100%;
+  }
+
+  .contact-form button.btn {
+    width: 100%;
+  }
+
+  .contact-form textarea {
+    min-height: 120px;
+  }
+
+  .contact-info {
+    flex-direction: column;
+  }
+
+  .con-item {
+    flex-direction: column;
+  }
+
+  .con-item .con-content {
+    text-align: center;
+  }
+}
+
+/* ************************************************footer******************************************************* */
+/*  Medium  */
+@media screen and (max-width: 992px) {
+  .foo {
+    flex-direction: column;
+  }
+
+  .social-logo,
+  .subscribe,
+  .get-contact {
+    flex: 1 1 100%;
+  }
+
+  .social-logo .social-icons {
+    justify-content: center;
+    margin-right: 0;
+  }
+
+  .sub-inp {
+    flex-direction: column;
+  }
+
+  .sub-inp input,
+  .sub-inp a {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .quick-links ul {
+    columns: 1;
+  }
+
+  .get-contact p {
+    font-size: 15px;
+  }
+
+  .get-contact p #ny {
+    margin-left: 0;
+  }
+}
+
+/*  Small */
+@media screen and (max-width: 576px) {
+  footer .logo h1 {
+    font-size: 28px;
+  }
+
+  .quick-links h3,
+  .subscribe h3,
+  .get-contact h3 {
+    font-size: 18px;
+  }
+
+  .sub-inp a {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  .get-contact i {
+    margin-right: 10px;
+  }
+
+  .get-contact p {
+    font-size: 14px;
+  }
+}
